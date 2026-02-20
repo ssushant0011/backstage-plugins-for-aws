@@ -44,7 +44,7 @@
     "@backstage/catalog-model": "^1.4.5",
     "@backstage/config": "^1.2.0",
     "@backstage/plugin-catalog-node": "^1.14.0",
-    "@langchain/core": "^0.3.18",
+    "@langchain/core": "^1.1.26",
     "@types/express": "*",
     "express": "^4.17.1",
     "express-promise-router": "^4.1.0",
@@ -52,7 +52,7 @@
     "zod": "^3.23.8"
   },
   "devDependencies": {
-    "@backstage/backend-defaults": "^0.2.16",
+    "@backstage/backend-defaults": "^0.15.2",
     "@backstage/backend-test-utils": "^1.0.2",
     "@backstage/cli": "^0.26.2",
     "@backstage/plugin-auth-backend": "^0.22.3",
