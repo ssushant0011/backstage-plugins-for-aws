@@ -40,7 +40,7 @@
     "@backstage/backend-plugin-api": "^1.0.2",
     "@backstage/errors": "^1.2.5",
     "@backstage/integration-aws-node": "^0.1.13",
-    "@backstage/plugin-scaffolder-node": "^0.6.0",
+    "@backstage/plugin-scaffolder-node": "^0.13.0",
     "fs-extra": "^11.2.0",
     "glob": "^11.0.0",
     "zod": "^3.22.4"
